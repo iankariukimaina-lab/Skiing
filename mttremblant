@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    h1 {
+      color: #e63946;
+    }
+    button {
+      margin-top: 20px;
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      background: #e63946;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #d62828;
+    }
+    #surprise {
+      display: none;
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hey ❤️</h1>
+    <p>
+      I was thinking about what would make Valentine’s Day truly special…
+      and the answer was easy.
+    </p>
+    <p><strong>Will you be my Valentine?</strong></p>
+    <button onclick="showLove()">Yes 💕</button>
+    <div id="surprise">
+      You just made my day 🥰  
+      Can’t wait to spend Valentine’s with you ❤️
+    </div>
+  </div>
+
+  <script>
+    function showLove() {
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+</body>
+</html>
